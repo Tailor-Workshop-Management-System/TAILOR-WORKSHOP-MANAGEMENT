@@ -27,7 +27,6 @@ Each order moves through the following stages from intake to collection:
 6. **Completed:** Final ironing done; SMS/WhatsApp reminder sent to customer for pickup and final FCFA balance payment.
 
 ## 4. Core Data Entities (Initial Database Design)
-*(Note: Specific data types and table schemas will be finalized once Group 13 confirms the backend tech stack on Saturday.)*
 
 * **Users:** `user_id`, `full_name`, `role` (`master_tailor` or `apprentice`), `phone_number`, `password_hash`
 * **Customers:** `customer_id`, `full_name`, `phone_number`, `whatsapp_enabled`, `notes`
